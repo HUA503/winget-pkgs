@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: HUA503.mcprism
+PackageVersion: 0.43.82
+Installers:
+  - Architecture: x64
+    InstallerType: zip
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: mcprism.exe
+        PortableCommandAlias: mcprism
+    InstallerUrl: https://github.com/HUA503/mcprism/releases/download/v0.43.82/mcprism_windows_amd64.zip
+    InstallerSha256: 76b3bcf06e8dbda413c51b50e785e29dbae8af0cdf400ed3aac8ce155198acb7
+  - Architecture: arm64
+    InstallerType: zip
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: mcprism.exe
+        PortableCommandAlias: mcprism
+    InstallerUrl: https://github.com/HUA503/mcprism/releases/download/v0.43.82/mcprism_windows_arm64.zip
+    InstallerSha256: d5f572c597658048bc12979fe56c70322b684e90a1789133971addc7ca52f6c2
+ManifestType: installer
+ManifestVersion: 1.28.0
